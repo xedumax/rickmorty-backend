@@ -24,24 +24,6 @@ Client (WebClient) → Consume la API externa de Rick and Morty
 
 DTOs → Manejo de datos de entrada y salida
 
-📁 Estructura del Proyecto
-rickmorty-backend
-├── .mvn/
-├── src
-│   ├── main
-│   │   ├── java/com/edc
-│   │   │   ├── controller
-│   │   │   ├── service
-│   │   │   ├── client
-│   │   │   └── dto
-│   │   └── resources
-│   │       └── application.yml
-│   └── test
-├── mvnw
-├── mvnw.cmd
-├── pom.xml
-└── README.md
-
 🔗 API Externa Consumida
 
 Este backend consume datos desde:
